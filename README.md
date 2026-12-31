@@ -34,6 +34,15 @@ This is my test game. It was coded with Claude Code but designed by me.
 
 Look under **Releases** on this page for a zip: unpack it and start the game. If there is none yet, build it yourself.
 
+You need 64-bit Windows 10 or 11 and a graphics card with OpenGL 3.3. Too slow? Set **Flight setup > Picture, sound and controls > Graphics** to FAST.
+
+Tried on:
+
+| PC | Result |
+|---|---|
+| Laptop with an RTX 3050 | The game was made and is played on this one |
+| AMD A8 (6000 series) with a GTX 1660 Super | Starts, menu and minigames are smooth. Whole flights not tried yet |
+
 ## Build it yourself (Windows)
 
 1. Install [MSYS2](https://www.msys2.org).
