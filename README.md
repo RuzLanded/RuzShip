@@ -92,6 +92,6 @@ The code is under the [MIT licence](LICENSE). The models, the font and the sound
 - Big Ruz and tower models: adapted from "As solid as the proof" by Machinist and the Tangle Discovery contributors (MIT)
 - Launch pad: adapted from "Ship 42 / Pad 2 Reconstruction" by Jay1023CN ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - Font: D-DIN (SIL Open Font License 1.1)
-- Engine sounds: recordings published by NASA, see `assets/sounds/SOURCES.md`
+- Engine roar: recordings published by NASA. Five short effects were made with an AI tool. See `assets/sounds/SOURCES.md`
 
 Links and the changes that were made are in [MODEL_ASSETS.md](MODEL_ASSETS.md). Keep these credits if you share the game.

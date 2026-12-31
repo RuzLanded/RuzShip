@@ -8,3 +8,8 @@
 Loudness was evened out and the ends were blended so they repeat without a gap.
 The deep rumble, the wind, the explosions and the double sonic boom are generated
 in `src/audio.cpp`; the pad microphone hardly picked up anything below 100 Hz.
+
+# Short effects
+
+`ignition.wav`, `engine_cutoff.wav`, `stage_separation.wav`, `boostback.wav` and `landing_burn.wav` were made with an AI tool
+in November 2026, as far as RuzLanded remembers. Which one was not written down. They are not recordings by NASA.
