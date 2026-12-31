@@ -4,9 +4,19 @@
 
 A 3D rocket game for Windows: launch the biggest rocket ever built, bring both halves home and catch them with the arms of the tower.
 
-<!-- RuzLanded: write 3 or 4 sentences in your own words here. Why did you make this? What do you like most about it? -->
+## Why I made this
 
-<!-- Put a screenshot in docs/ and show it here: ![A tower catch](docs/catch.png) -->
+Welcome to my first game! It's about a journey: you start with a bad ship and work your way up until you have one that can fly all the way to Mars.
+
+I made this game because I've been interested in Starship ever since IFT-1, when I watched it blow up with my dad. But I really liked how SpaceX kept trying, over and over again, until it could be caught.
+
+What I'm most proud of is how the physics really works, and how the air really has an effect on the ship.
+
+The hardest part was that I kept waiting too much and not starting. But when I thought about it again, I realised I could just brute-force it and add anything I really want. That's where the ideas came from, over and over again.
+
+This is my test game. It was coded with Claude Code but designed by me.
+
+*RuzLanded*
 
 **Unofficial fan game, inspired by SpaceX's Starship. Not made, approved or endorsed by SpaceX or NASA.**
 
