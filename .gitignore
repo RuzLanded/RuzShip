@@ -1,0 +1,21 @@
+# saves and recordings of the player
+/*.txt
+!/CMakeLists.txt
+/*.csv
+/saves/
+/ghosts/
+/videos/
+/races/
+/screenshots/
+/screenshot*.png
+# builds and backups
+/build*/
+/backups/
+*.exe
+*.zip
+# models without a clear licence
+*.glb
+# radio calls: real voices, not part of the public project (see assets/voice/SOURCES.md)
+/assets/voice/*.wav
+# editor
+/.vscode/

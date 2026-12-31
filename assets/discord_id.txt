@@ -1,0 +1,3 @@
+Discord Rich Presence: the APPLICATION ID from discord.com/developers/applications is on the next line.
+1588278284532322437
+It is not a secret. (The client secret is one: it is never needed here.) Without a number nothing is sent.
